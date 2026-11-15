@@ -1,0 +1,110 @@
+{
+ "updated": "2026-12-12 19:13:47",
+ "ai": "Бесплатно: Google Gemini (gemini-3.8-flash) → Pollinations (openai)",
+ "bot_owner_bound": true,
+ "counts": {
+  "vacancies": 2722,
+  "newToday": 34,
+  "scored": 2722,
+  "queue": 0,
+  "applied": 0,
+  "appliedToday": 0,
+  "waitingUser": 160,
+  "replies": 0,
+  "hot": 0,
+  "invited": 0,
+  "offers": 0
+ },
+ "bySource": [
+  {
+   "source": "fl",
+   "n": 732
+  },
+  {
+   "source": "linkedin",
+   "n": 431
+  },
+  {
+   "source": "jobicy",
+   "n": 320
+  },
+  {
+   "source": "telegram",
+   "n": 310
+  },
+  {
+   "source": "habr",
+   "n": 282
+  },
+  {
+   "source": "getmatch",
+   "n": 243
+  },
+  {
+   "source": "hn",
+   "n": 166
+  },
+  {
+   "source": "wwr",
+   "n": 133
+  },
+  {
+   "source": "arbeitnow",
+   "n": 37
+  },
+  {
+   "source": "himalayas",
+   "n": 22
+  },
+  {
+   "source": "indeed",
+   "n": 17
+  },
+  {
+   "source": "remoteok",
+   "n": 12
+  },
+  {
+   "source": "trudvsem",
+   "n": 6
+  },
+  {
+   "source": "remotive",
+   "n": 4
+  },
+  {
+   "source": "glassdoor",
+   "n": 4
+  },
+  {
+   "source": "workingnomads",
+   "n": 3
+  }
+ ],
+ "last_tick": [
+  "оценено 0",
+  "откликов 0"
+ ],
+ "engine": {
+  "at": "2026-12-12T07:40:55.073614+00:00",
+  "stats": {
+   "vk": 0,
+   "remoteok": 6,
+   "hh": 0,
+   "remotive": 13,
+   "fl": 60,
+   "wwr": 599,
+   "workingnomads": 9,
+   "arbeitnow": 1,
+   "jobicy": 208,
+   "hn": 165,
+   "getmatch": 50,
+   "telegram": 249,
+   "himalayas": 52,
+   "habr": 231,
+   "jobspy": 155,
+   "trudvsem": 5
+  }
+ },
+ "errors": []
+}
